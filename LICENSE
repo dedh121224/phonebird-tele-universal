@@ -1,0 +1,61 @@
+PhoneBird Tele Universal — License & Non-Commercial Notice
+==========================================================
+
+Copyright (c) 2026 PhoneBird Tele Contributors
+
+1. OVERALL DISTRIBUTION LICENSE (NON-COMMERCIAL ONLY)
+-----------------------------------------------------
+This project, including its bundled AI models and prebuilt APK releases, is
+distributed strictly for personal, educational, and non-commercial use under
+the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+License (CC BY-NC-SA 4.0):
+
+  https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+You are free to:
+  - Share: copy and redistribute the material in any medium or format
+  - Adapt: remix, transform, and build upon the material
+
+Under the following terms:
+  - Attribution: You must give appropriate credit, provide a link to the
+    license, and indicate if changes were made.
+  - NonCommercial (禁止商用): You may NOT use this project, its bundled models,
+    or its compiled APKs for commercial purposes, commercial distribution,
+    paid products, or commercial services.
+  - ShareAlike: If you remix, transform, or build upon the material, you must
+    distribute your contributions under the same license as the original.
+
+2. BUNDLED MODEL & THIRD-PARTY LICENSES
+---------------------------------------
+This repository bundles pre-trained neural network models and depends on
+third-party libraries subject to their respective licenses:
+
+  (a) Bird-Eye Pose Model (`app/src/main/assets/bird_detector_eye_pose.tflite`)
+      License: STRICTLY NON-COMMERCIAL (禁止商用).
+      Commercial use, resale, or inclusion in any commercial product or
+      service is strictly prohibited.
+
+  (b) Bird Detection Model (`app/src/main/assets/bird_detector_yolo11n.tflite`)
+      Based on Ultralytics YOLO11n.
+      License: GNU Affero General Public License v3.0 (AGPL-3.0).
+      See: https://github.com/ultralytics/ultralytics/blob/main/LICENSE
+      Commercial closed-source use requires a separate Ultralytics Enterprise
+      License.
+
+  (c) TensorFlow Lite (`org.tensorflow:tensorflow-lite*`)
+      License: Apache License 2.0
+      See: https://www.apache.org/licenses/LICENSE-2.0
+
+  (d) AndroidX HeifWriter (`androidx.heifwriter:heifwriter`)
+      License: Apache License 2.0
+      See: https://www.apache.org/licenses/LICENSE-2.0
+
+3. DISCLAIMER OF WARRANTY
+-------------------------
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
